@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="ovni_green">#39FF14</color>
+    <color name="space_navy">#001220</color> <color name="neon_green">#39FF14</color>
+    <color name="ovni_green_neon_fade">#3300FFAB</color>
+    <color name="azul_marino">#0A192F</color>       <color name="azul_contenedor">#112240</color>   <color name="hint_text">#8892B0</color>         </resources>

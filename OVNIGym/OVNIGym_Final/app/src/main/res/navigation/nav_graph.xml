@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.ovnigym.app.ui.fragments.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_home_to_planificacion"
+            app:destination="@id/planificacionFragment" />
+        <action
+            android:id="@+id/action_home_to_mapa"
+            app:destination="@id/mapFragment" />
+        <action
+            android:id="@+id/action_home_to_iaFragment"
+            app:destination="@id/iaFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/iaFragment"
+        android:name="com.ovnigym.app.ui.fragments.IAFragment"
+        android:label="IA" />
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.ovnigym.app.ui.fragments.MapFragment" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.ovnigym.app.ui.fragments.ProfileFragment"
+        android:label="Perfil" />
+
+    <fragment
+        android:id="@+id/planificacionFragment"
+        android:name="com.ovnigym.app.ui.fragments.PlanificacionFragment" />
+
+    <fragment
+        android:id="@+id/nutritionFragment"
+        android:name="com.ovnigym.app.ui.fragments.NutritionFragment"
+        android:label="Suministros"
+        app:layout="@layout/fragment_nutrition" />
+
+</navigation>

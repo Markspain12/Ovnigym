@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/rounded_container"
+    android:backgroundTint="#050510"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="30dp">
+
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/btn_star_big_on"
+        app:tint="#39FF14" /> <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="¡ASCENSO CONCEDIDO!"
+    android:textColor="#39FF14"
+    android:textSize="20sp"
+    android:textStyle="bold"
+    android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/tv_nuevo_rango"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EXPLORADOR NIV. 2"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginTop="5dp"/>
+
+    <Button
+        android:id="@+id/btn_aceptar_ascenso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RECIBIR GALONES"
+        android:backgroundTint="#39FF14"
+        android:textColor="#050510"
+        android:layout_marginTop="20dp" />
+</LinearLayout>

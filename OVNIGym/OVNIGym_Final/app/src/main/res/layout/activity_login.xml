@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050510"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@drawable/rounded_container"
+        android:orientation="vertical"
+        android:padding="30dp"
+        android:elevation="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ACCESO AL SECTOR"
+            android:textColor="#39FF14"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <EditText
+            android:id="@+id/et_usuario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="NICK DE RECLUTA"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#80FFFFFF"
+            android:backgroundTint="#39FF14"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/et_password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="CONTRASEÑA"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#80FFFFFF"
+            android:backgroundTint="#39FF14"
+            android:inputType="textPassword"
+            android:layout_marginTop="15dp"
+            android:padding="12dp"/>
+
+        <CheckBox
+            android:id="@+id/cb_recordar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recordar sesión"
+            android:textColor="#80FFFFFF"
+            android:buttonTint="#39FF14"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btn_entrar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CONECTAR"
+            android:backgroundTint="#39FF14"
+            android:textColor="#050510"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/tv_ir_a_registro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿NUEVO RECLUTA? ALÍSTATE AQUÍ"
+            android:textColor="#39FF14"
+            android:textSize="12sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:padding="10dp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</RelativeLayout>

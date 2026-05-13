@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050510">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="#121225"
+            app:cardCornerRadius="20dp"
+            app:strokeColor="#3339FF14"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="25dp"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@android:drawable/btn_star_big_on"
+                    app:tint="#39FF14" />
+
+                <TextView
+                    android:id="@+id/tv_perfil_nick"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="10dp"
+                    android:text="RECLUTA"/>
+
+                <TextView
+                    android:id="@+id/tv_rango_nombre"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#39FF14"
+                    android:textSize="14sp"
+                    android:layout_marginTop="5dp"
+                    android:text="RANGO: CADETE"/>
+
+                <ProgressBar
+                    android:id="@+id/pb_experiencia"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="12dp"
+                    android:layout_marginTop="20dp"
+                    android:progressDrawable="@android:drawable/progress_horizontal"
+                    android:progressTint="#39FF14"/>
+
+                <TextView
+                    android:id="@+id/tv_xp_detalle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#80FFFFFF"
+                    android:textSize="12sp"
+                    android:layout_marginTop="8dp"
+                    android:text="0 / 100 XP"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:columnCount="2">
+            <TextView android:id="@+id/tv_stats_misiones" android:layout_columnWeight="1" android:gravity="center" android:textColor="#FFF" android:textSize="18sp" android:textStyle="bold" android:background="#1A1A30" android:padding="15dp" android:layout_margin="5dp" android:text="0\nMisiones"/>
+            <TextView android:id="@+id/tv_stats_rango" android:layout_columnWeight="1" android:gravity="center" android:textColor="#39FF14" android:textSize="18sp" android:textStyle="bold" android:background="#1A1A30" android:padding="15dp" android:layout_margin="5dp" android:text="LVL\n1"/>
+        </GridLayout>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="#121225"
+            app:cardCornerRadius="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="CONDECORACIONES DE FLOTA"
+                    android:textColor="#39FF14"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="15dp"/>
+
+                <GridLayout
+                    android:id="@+id/grid_insignias"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="3"
+                    android:useDefaultMargins="true"
+                    android:alignmentMode="alignMargins" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_cerrar_sesion"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="10dp"
+            android:text="EYECTAR SESIÓN"
+            android:textColor="#050510"
+            android:textStyle="bold"
+            app:backgroundTint="#FF5252"
+            app:cornerRadius="12dp"
+            app:icon="@android:drawable/ic_lock_power_off"
+            app:iconGravity="textStart"
+            app:iconTint="#050510" />
+
+        <View android:layout_width="match_parent" android:layout_height="80dp"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
